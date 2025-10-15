@@ -23,8 +23,3 @@ Based on `/design/responsive` videos, make sure your typography is `responsive` 
 😎 Happy Coding!
 
 **_NOTE_**: You must use all `CSS` & `HTML` seen so far in the course -> Flexbox, Reponsive Design using only Flexbox, Responsive Images, Background Images, etc. Use margin and padding sparingly as seen in previous projects.
-# figma-design
-# figma-design
-# figma-design
-# figma-design
-# figma-design
