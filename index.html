@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Figma Land</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header__content">
+            <div class="header__left">
+                <nav class="nav" aria-label="Primary Navigation">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a class="nav__link" href="#home">Home</a></li>
+                        <li class="nav__item"><a class="nav__link" href="#features">Product</a></li>
+                        <li class="nav__item"><a class="nav__link" href="#pricing">Pricing</a></li>
+                        <li class="nav__item"><a class="nav__link" href="#about">About</a></li>
+                        <li class="nav__item"><a class="nav__link" href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="header__center">
+                <a href="#home" class="logo" aria-label="Figma Land">
+                    <img src="src/assets/logos/figma-land.png" alt="Figma Land" class="logo__img" />
+                </a>
+            </div>
+            <div class="header__right">
+                <div class="social social--header" aria-label="Social links">
+                    <a href="#" aria-label="Twitter"><img src="src/assets/logos/ant-design_twitter-outlined.svg"
+                            alt="Twitter"></a>
+                    <a href="#" aria-label="Facebook"><img src="src/assets/logos/ant-design_facebook-filled.svg"
+                            alt="Facebook"></a>
+                    <a href="#" aria-label="LinkedIn"><img src="src/assets/logos/ant-design_linkedin-filled.svg"
+                            alt="LinkedIn"></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero__bg">
+            <div class="container hero__content">
+                <h2 class="hero__title">The best products start with Figma</h2>
+                <p class="hero__lead">Most calendars are designed for teams. Slate is designed for freelancers.</p>
+                <a class="btn btn--primary hero__cta" href="#">Try For Free</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="features__title">Features</h2>
+            <p class="features__lead">Most calendars are designed for teams. Slate is designed for freelancers.</p>
+
+            <div class="features__list">
+                <article class="feature">
+                    <img class="feature__icon" src="src/assets/icons/mdi_drawing.svg" alt="Drawing icon" />
+                    <h3 class="feature__title">OpenType features<br>Variable fonts</h3>
+                    <p class="feature__desc">Slate helps you see how many more days you need to work to reach your
+                        financial goal.</p>
+                </article>
+                <article class="feature">
+                    <img class="feature__icon" src="src/assets/icons/mdi_draw.svg" alt="Draw icon" />
+                    <h3 class="feature__title">Design with real data</h3>
+                    <p class="feature__desc">Slate helps you see how many more days you need to work to reach your
+                        financial goal.</p>
+                </article>
+                <article class="feature">
+                    <img class="feature__icon" src="src/assets/icons/mdi_brush.svg" alt="Brush icon" />
+                    <h3 class="feature__title">Fastest way to<br>take action</h3>
+                    <p class="feature__desc">Slate helps you see how many more days you need to work to reach your
+                        financial goal.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="showcase">
+        <div class="container showcase__wrap">
+            <div class="showcase__card">
+                <img src="src/assets/images/person-writing.jpg" alt="Person" class="showcase__media">
+                <button class="showcase__play" aria-label="Play video">▶</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="split">
+        <div class="container split__wrap">
+            <div class="split__text">
+                <h3>Fastest way to organize</h3>
+                <p>Most calendars are designed for teams. Slate is designed for freelancers.</p>
+                <a class="btn btn--primary" href="#">Try For Free</a>
+            </div>
+            <div class="split__media">
+                <img src="src/assets/images/macbook-pro.png" alt="App screenshot" />
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container newsletter__wrap">
+            <div class="newsletter__illustration">
+                <img src="src/assets/images/undraw_newsletter_vovu.svg" alt="Newsletter illustration">
+            </div>
+            <div class="newsletter__form">
+                <h4>Lightning fast prototyping</h4>
+                <p>Subscribe to our newsletter to get product updates.</p>
+                <form>
+                    <input type="email" placeholder="Your email" aria-label="Your email">
+                    <button class="btn btn--primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="pricing__title">Pricing</h2>
+            <p class="pricing__lead">Slate is designed for freelancers who want simplicity and focus.</p>
+            <div class="pricing__cards">
+                <div class="card">
+                    <h3 class="card__title">Free</h3>
+                    <p class="card__price">$0 <span class="card__period">/ mo</span></p>
+                    <ul class="card__list">
+                        <li>1 project</li>
+                        <li>Basic support</li>
+                    </ul>
+                    <a class="btn" href="#">Order Now</a>
+                </div>
+                <div class="card card--highlight">
+                    <h3 class="card__title">Standard</h3>
+                    <p class="card__price">$10 <span class="card__period">/ mo</span></p>
+                    <ul class="card__list">
+                        <li>10 projects</li>
+                        <li>Priority support</li>
+                    </ul>
+                    <a class="btn btn--primary" href="#">Order Now</a>
+                </div>
+                <div class="card">
+                    <h3 class="card__title">Business</h3>
+                    <p class="card__price">$99 <span class="card__period">/ mo</span></p>
+                    <ul class="card__list">
+                        <li>Unlimited projects</li>
+                        <li>Dedicated support</li>
+                    </ul>
+                    <a class="btn" href="#">Order Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="partners">
+        <div class="container partners__wrap">
+            <h3 class="partners__title">Partners</h3>
+            <p class="partners__lead">Most calendars are designed for teams.<br>Slate is designed for freelancers</p>
+            <div class="partners__grid">
+                <div class="partner-card">
+                    <span class="partner-card__label">Client Name</span>
+                    <img src="src/assets/logos/google.png" alt="Google" />
+                </div>
+                <div class="partner-card">
+                    <span class="partner-card__label">Client Name</span>
+                    <img src="src/assets/logos/amazon.png" alt="Amazon" />
+                </div>
+                <div class="partner-card">
+                    <span class="partner-card__label">Client Name</span>
+                    <img src="src/assets/logos/microsoft.png" alt="Microsoft" />
+                </div>
+                <div class="partner-card">
+                    <span class="partner-card__label">Client Name</span>
+                    <img src="src/assets/logos/uber.png" alt="Uber" />
+                </div>
+                <div class="partner-card">
+                    <span class="partner-card__label">Client Name</span>
+                    <img src="src/assets/logos/dropbox.png" alt="Dropbox" />
+                </div>
+                <div class="partner-card">
+                    <span class="partner-card__label">Client Name</span>
+                    <img src="src/assets/logos/google.png" alt="Google" />
+                </div>
+                <div class="partner-card">
+                    <span class="partner-card__label">Client Name</span>
+                    <img src="src/assets/logos/uber.png" alt="Uber" />
+                </div>
+                <div class="partner-card">
+                    <span class="partner-card__label">Client Name</span>
+                    <img src="src/assets/logos/amazon.png" alt="Amazon" />
+                </div>
+            </div>
+            <div class="partners__cta">
+                <a class="btn btn--primary" href="#">Try For Free</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container testimonials__wrap">
+            <h3 class="testimonials__title">Testimonials</h3>
+            <p class="testimonials__lead">Most calendars are designed for teams. Slate is designed for freelancers.</p>
+            <div class="testimonial">
+                <img class="testimonial__avatar" src="src/assets/images/avatar.png" alt="User avatar" />
+                <blockquote class="testimonial__quote">"Figma Land helped our team ship prototypes faster."</blockquote>
+                <cite class="testimonial__cite">— Designer at Acme</cite>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer__content">
+            <p>© 2025 Figma Land</p>
+            <div class="social">
+                <img src="src/assets/logos/ant-design_twitter-outlined.svg" alt="Twitter" />
+                <img src="src/assets/logos/ant-design_facebook-filled.svg" alt="Facebook" />
+                <img src="src/assets/logos/ant-design_linkedin-filled.svg" alt="LinkedIn" />
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
